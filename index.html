@@ -1,0 +1,72 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<title>CSE Department | Home</title>
+<meta name="viewport" content="width=device-width, initial-scale=1.0">
+<link rel="stylesheet" href="style.css">
+<link rel="preconnect" href="https://fonts.googleapis.com">
+<link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+<link href="https://fonts.googleapis.com/css2?family=Poppins:ital,wght@0,100;0,200;0,300;0,400;0,500;0,600;0,700;0,800;0,900;1,100;1,200;1,300;1,400;1,500;1,600;1,700;1,800;1,900&display=swap" rel="stylesheet">
+<link rel="stylesheet" href="https://stackpath.bootstrapcdn.com/font-awesome/4.7.0/css/font-awesome.min.css">
+</head>
+
+<body>
+ <section class="header">
+    <nav>
+        <a href="index.html"><img src="86767009-cbf5-4951-8885-597234ce4407.png"></a>
+        <div class="nav-links" id="navLinks">
+            <i class="fa fa-times" onclick="hidemenu()"></i> 
+            <ul>
+                <li><a href="index.html">HOME</a></li>
+                <li><a href="FACULTY.html">FACULTY</a></li>
+                <li><a href="program.html">PROGRAMS</a></li>
+                <li><a href="events.html">NOTICES</a></li>
+                <li><a href="contact.html">CONTACT</a></li>
+            </ul>
+        </div>
+       <i class="fa fa-bars"onclick="showmenu()"></i>
+    </nav>
+    <div class="test-box">
+        <h1>COMPUTER SCIENCE ENGINEERING & APPLICATIONS</h1>
+        <P>Lorem ipsum dolor sit amet consectetur adipisicing elit. Tenetur,
+             non illo quia pariatur ipsam veritatis ab. Est dolor pariatur obcaecati
+              maxime sequi? Nihil modi illo culpa totam quas? Atque, provident.</P>
+       <ul><a href="knowmore.html" class="hero-btn">VISIT US TO KNOW MORE </a></ul> 
+
+    </div>
+    
+ </section>
+ <section class="courses">
+    <h1>COURSES WE OFFER</h1>
+    <P>Lorem ipsum dolor sit, amet consectetur adipisicing elit.</P>
+    <div class="row">
+        <div class="course-col">
+            <h3>DEGREE</h3>
+            <p>Lorem ipsum dolor sit, amet consectetur adipisicing elit. Nobis dolorem corporis maiores dolore, nisi molestias a quos,
+                 aliquam blanditiis animi temporibus, earum ipsam nulla velit excepturi reiciendis quod cumque inventore.</p>
+
+        </div>
+        <div class="course-col">
+            <h3>POST-GRADUATION</h3>
+            <p>Lorem ipsum dolor sit, amet consectetur adipisicing elit. Nobis dolorem corporis maiores dolore, nisi molestias a quos,
+                 aliquam blanditiis animi temporibus, earum ipsam nulla velit excepturi reiciendis quod cumque inventore.</p>
+
+        </div>
+        
+
+
+    </div>
+
+ </section>
+      
+      <script>
+    var navLinks=document.getElementById("navLinks");
+    function showmenu(){
+        navLinks.style.right="0";
+    }
+    function hidemenu(){
+        navLinks.style.right="-200px";
+    }
+    </script>
+</body>
+</html>
